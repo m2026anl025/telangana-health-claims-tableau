@@ -1,0 +1,8 @@
+metric,value
+Claim records,182021.0
+Distinct Patient_ID values,108202.0
+Total claimed amount (INR crore),437.07
+Out-of-origin-district records,100621.0
+Out-of-origin-district share %,55.3
+Patient-origin districts,10.0
+Hospital districts,23.0

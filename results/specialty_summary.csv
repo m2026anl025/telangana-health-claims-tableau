@@ -1,0 +1,28 @@
+Category,claim_records,distinct_patient_ids,claimed_amount_crore,share_of_records_pct,share_of_amount_pct
+Medical Oncology,32079,9313,17.09,17.6,3.9
+Poly Trauma,29617,26462,78.49,16.3,18.0
+Nephrology,29029,7333,37.45,15.9,8.6
+Genito Urinary Surgeries,19804,15350,42.89,10.9,9.8
+Cardiac And Cardiothoracic Surgery,16643,12866,107.57,9.1,24.6
+Radiation Oncology,9986,6587,32.03,5.5,7.3
+Pediatrics,7144,6441,13.5,3.9,3.1
+General Surgery,5261,5202,13.97,2.9,3.2
+Neurosurgery,4785,4469,23.83,2.6,5.5
+Neurology,4318,4291,7.9,2.4,1.8
+Orthopedic  Surgery And Procedures,4110,3631,7.7,2.3,1.8
+Surgical Oncology,3703,3159,12.67,2.0,2.9
+Cardiology,3312,3304,9.37,1.8,2.1
+Pediatric Surgeries,2441,2337,9.98,1.3,2.3
+Ophthalmology  Surgery,2069,1632,2.9,1.1,0.7
+Ent  Surgery,1922,1910,3.0,1.1,0.7
+Gynaecology And Obstetrics  Surgery,1621,1612,3.62,0.9,0.8
+Plastic Surgery,1111,1072,3.14,0.6,0.7
+Pulmonology,1040,1017,2.27,0.6,0.5
+Gastroenterology,759,729,1.69,0.4,0.4
+Surgical Gastro Enterology,381,361,1.99,0.2,0.5
+Critical Care,359,359,1.33,0.2,0.3
+General Medicine,220,169,0.41,0.1,0.1
+Rheumatology,211,204,0.46,0.1,0.1
+Endocrinology,41,41,0.06,0.0,0.0
+Cochlear Implant Surgery,33,33,1.72,0.0,0.4
+Dermatology,22,22,0.05,0.0,0.0

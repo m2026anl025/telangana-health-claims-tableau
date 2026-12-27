@@ -1,0 +1,11 @@
+Patient_District,claim_records,out_of_district_records,out_of_district_pct,leading_category,leading_category_records,leading_category_share_pct,top_external_destination
+Hyderabad,26723,4298,16.1,Nephrology,8572,32.1,Ranga Reddy
+Warangal,24784,9253,37.3,Poly Trauma,6173,24.9,Hyderabad
+Ranga Reddy,23819,15666,65.8,Nephrology,4787,20.1,Hyderabad
+Karimnagar,22368,7556,33.8,Medical Oncology,4732,21.2,Hyderabad
+Nalgonda,19904,17409,87.5,Medical Oncology,3591,18.0,Hyderabad
+Mahabubnagar,19164,13801,72.0,Poly Trauma,3380,17.6,Hyderabad
+Medak,12735,11046,86.7,Medical Oncology,2154,16.9,Hyderabad
+Khammam,12047,7975,66.2,Medical Oncology,2558,21.2,Hyderabad
+Nizamabad,11792,5919,50.2,Medical Oncology,2531,21.5,Hyderabad
+Adilabad,8685,7698,88.6,Medical Oncology,1826,21.0,Hyderabad

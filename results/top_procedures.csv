@@ -1,0 +1,16 @@
+Surgery_Name,Category,claim_records,distinct_patient_ids,records_per_id
+Maintenance Hemodialysis For Crf,Nephrology,25935,5246,4.94
+Surgical Correction Of Longbone Fracture,Poly Trauma,24976,23892,1.05
+Chemotherapy for Cervical Cancer with Weekly Cisplatin,Medical Oncology,9815,3012,3.26
+ursl,Genito Urinary Surgeries,6374,6319,1.01
+Palliative Chemotherapy for unlisted Regimen,Medical Oncology,6321,2239,2.82
+Coronary Balloon Angioplasty with Drug eluting stent(00.45),Cardiac And Cardiothoracic Surgery,5418,5393,1.0
+PCNL,Genito Urinary Surgeries,4010,3948,1.02
+Dj Stent (One Side),Genito Urinary Surgeries,3482,3438,1.01
+Brachytherapy Intracavitary II. Hdr Per Application,Radiation Oncology,3243,1269,2.56
+Medical Management of Ischemic Strokes,Neurology,3047,3031,1.01
+Radical Treatment With Photons External Beam Radiotherapy (on Linear Accelerator),Radiation Oncology,2839,2829,1.0
+PTCA 1 Additional Drug eluting Stent (00.46),Cardiac And Cardiothoracic Surgery,2513,2506,1.0
+Management Of Acute MI With Angiogram,Cardiology,2345,2343,1.0
+Chemotherapy for Breast Cancer with Paclitaxel,Medical Oncology,2310,780,2.96
+Chemotherapy for Breast Cancer with 5- Fluorouracil A-C (Fac),Medical Oncology,2128,586,3.63
